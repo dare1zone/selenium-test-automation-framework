@@ -1,22 +1,12 @@
 # Selenium Test Automation Framework
 
-Automation testing framework built with Selenium WebDriver using the Page Object Model design pattern.
+This repository contains a test automation framework built with Selenium WebDriver.
 
-## Technologies
+This project is currently a learning project where I am experimenting with:
 
-Python  
-Selenium WebDriver  
-PyTest  
+- Page Object Model
+- Automated regression tests
+- Selenium WebDriver
+- PyTest integration
 
-## Features
-
-Automated regression testing  
-Reusable page objects  
-Structured test cases  
-Easy CI/CD integration
-
-## Example Test Coverage
-
-Login functionality  
-User dashboard navigation  
-Form submission validation
+More test cases will be added over time.
